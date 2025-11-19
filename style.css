@@ -1,0 +1,163 @@
+     * { margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Arial", sans-serif;
+    }
+
+    body {
+      scroll-snap-type: y mandatory;
+      overflow-y: scroll;
+      height: 100vh;
+    }
+
+    
+    nav {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      backdrop-filter: blur(15px);
+      color: white;
+      font-size: 20px;
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 10;
+    }
+
+    nav .brand {
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    section {
+      scroll-snap-align: start;
+      height: 100vh;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+      padding: 40px;
+    }
+
+   
+    #slide1 {
+      background: #2ea3f2;
+      color: white;
+      position: relative;
+      padding-top: 130px;
+    }
+
+    #slide1 h1 {
+      font-size: 48px;
+      margin-bottom: 20px;
+      max-width: 600px;
+    }
+
+    #slide1 input {
+      padding: 12px 20px;
+      width: 260px;
+      border: none;
+      border-radius: 4px;
+      margin-right: 10px;
+    }
+
+    #slide1 button {
+      padding: 12px 20px;
+      background: #f9a825;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    
+    #slide2 {
+      background: #f6f6f6;
+      color: #333;
+    }
+
+    .features {
+      display: flex;
+      gap: 60px;
+      margin-top: 40px;
+    }
+
+    .feature {
+      width: 250px;
+    }
+
+    .feature img {
+      width: 110px;
+      margin-bottom: 15px;
+    }
+
+    
+    #slide3 {
+      background: #ffffff;
+      color: #333;
+    }
+
+    #slide3 img {
+      width: 300px;
+      margin-top: 30px;
+    }
+
+    
+    #slide4 {
+      background: #f7f7f7;
+      color: #333;
+    }
+
+    .team {
+      display: flex;
+      gap: 60px;
+      margin-top: 40px;
+    }
+
+    .member img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 15px;
+    }
+
+   
+    #contact {
+      background: #f6f6f6;   
+      color: #333;
+      padding-top: 100px;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    #contact form {
+      display: flex;
+      flex-direction: column;
+      width: 400px;
+      gap: 15px;
+    }
+
+    #contact input,
+    #contact textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    #contact button {
+      padding: 12px;
+      border: none;
+      background: #f9a825;
+      color: white;
+      cursor: pointer;
+      border-radius: 6px;
+    }
